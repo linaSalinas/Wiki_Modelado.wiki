@@ -1,0 +1,1 @@
+_(Se explicará cada una de las diferencias entre la notación MER de chen y la notación pata de gallina.)_
