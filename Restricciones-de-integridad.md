@@ -1,0 +1,1 @@
+_(Enunciar y explicar las restricciones de integridad haciendo uso del ejemplo.)_
