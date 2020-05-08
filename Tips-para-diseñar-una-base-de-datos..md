@@ -1,0 +1,1 @@
+_(Se agregarán ciertas recomendaciones que se deben tener en cuenta al momento de diseñar una base de datos.)_
