@@ -1,0 +1,1 @@
+_(Utilizando el ejemplo seleccionado se describirán los elementos sintácticos de la notación pata de gallina.)_
