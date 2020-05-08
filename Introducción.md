@@ -1,1 +1,1 @@
-una breve descripción del tema que se tratará en la wiki.
+_(una breve descripción del tema que se tratará en la wiki.)_
