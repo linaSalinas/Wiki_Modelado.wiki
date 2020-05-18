@@ -39,6 +39,6 @@ _Cada tarjeta tiene asociados un grupo de sobrinos que pueden ganar puntos con s
 
 4. Cuando ya tenemos todos identificados, listamos y miramos según la definición que tenemos de los conceptos, si los sustantivos que tenemos son entidades, atributos o elementos que pertenecen al dominio de una entidad.
    
-
+   ![Sustantivos](https://user-images.githubusercontent.com/47872256/82219500-f8a7d180-98e2-11ea-9acb-4690a6673dba.JPG)
 
 5. Lo siguiente es plasmar en una tabla las entidades que hemos encontrado, ponemos en las columnas y las filas los nombres de las entidades, esto para saber cuáles entidades están relacionadas y cuáles podrían ser los nombres de estas relaciones (cada nombre se representa como un verbo)
