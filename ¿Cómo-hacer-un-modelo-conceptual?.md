@@ -8,7 +8,7 @@ Cuando estamos desarrollando una base de datos el modelo conceptual es muy impor
 
 _`La pizzería` Tío Sam  es un negocio familiar que requiere de una aplicación y una base de datos para soportar los procesos de compra/venta y despacho de `pizzas`. A la fecha, toda la información se guarda manualmente en una `libreta de pedidos` y luego se contabiliza usando Excel. 
 `El menú` del `restaurante` es sencillo. `Los clientes` pueden comprar uno de los 10 `sabores` de `pizza` (e.g. pepperoni, hawaiana, vegetariana, etc.) en uno de los tres posibles `tamaños` (personal, mediana y grande). `El dueño` de la pizzería es ecologista por tanto sólo incluye en `el menú`  `jugos naturales` (de frutas, en agua o leche, por vaso o jarra y endulzados con panela o stevia).  También se sirve agua (sin costo alguno) para `los clientes` que no quieren tomar jugo.
-En la pizzería Tío Sam,  las pizzas pueden servirse para (1) ser consumidas en el restaurante, (2) para llevar,  o (3) para ser despachadas a domicilio. Cuando se realiza una venta, se debe registrar el tipo de servicio.   Las pizzas tienen un precio base, pero su precio de venta varía dependiendo del tipo de servicio así:  (1) se suman $5.000  si se sirve en el restaurante; (2) se suman $2.000 por el empaque si es para llevar;  y (3) se suman $7.000 por los empaques más el servicio de domicilio._ 
+En la pizzería Tío Sam,  las pizzas pueden servirse para (1) ser consumidas en el restaurante, (2) para llevar,  o (3) para ser despachadas a domicilio. Cuando se realiza una venta, se debe registrar el tipo de servicio.   Las pizzas tienen un `precio` base, pero su precio de venta varía dependiendo del tipo de servicio así:  (1) se suman $5.000  si se sirve en el restaurante; (2) se suman $2.000 por el empaque si es para llevar;  y (3) se suman $7.000 por los empaques más el servicio de domicilio._ 
 
 _Ahora bien, el dueño de la pizzería quiere registrar los clientes que hacen pedidos a domicilio.  La idea es registrar los datos de un cliente cuando hace un pedido a domicilio por primera vez. De esta forma, cuando el cliente vuelve a llamar solo hay que preguntarle su número telefónico.  A partir del número telefónico se recuperan los datos necesarios para hacer el domicilio y se continúa registrando el pedido._
 
@@ -19,11 +19,26 @@ _Cada tarjeta tiene asociados un grupo de sobrinos que pueden ganar puntos con s
 **Utilizaremos los siguientes pasos para diseñar el modelo conceptual:**
 
 1. Leer detalladamente el enunciado del problema.
+
 2. Especificar el objetivo de la aplicación (esto con el fin de contextualizarnos sobre el qué, para qué, por qué, entre otros de lo que desarrollaremos)
 
 3. Identificar todos los sustantivos que contenga el enunciado y listarlos (esto se puede realizar en una tabla)
  Esto nos servirá para identificar entidades, atributos y relaciones.
+ Aquí tenemos algunos de los sustantivos identificados:
+  * Pizzeria
+  * Pizza
+  * Libreta de pedidos
+  * Menú
+  * Restaurante
+  * Cliente
+  * Sabor
+  * Tamaño
+  * Dueño
+  * Jugo Natural
+  * Precio
 
 4. Cuando ya tenemos todos identificados, listamos y miramos según la definición que tenemos de los conceptos, si los sustantivos que tenemos son entidades, atributos o elementos que pertenecen al dominio de una entidad.
+   
+
 
 5. Lo siguiente es plasmar en una tabla las entidades que hemos encontrado, ponemos en las columnas y las filas los nombres de las entidades, esto para saber cuáles entidades están relacionadas y cuáles podrían ser los nombres de estas relaciones (cada nombre se representa como un verbo)
