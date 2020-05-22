@@ -37,10 +37,25 @@ _Cada tarjeta tiene asociados un grupo de sobrinos que pueden ganar puntos con s
   * Jugo Natural
   * Precio
 
+Cuando listamos los sustantivos debemos plantearnos una serie de preguntas que nos ayudarán a descubrir cuáles de ellos son entidades, atributos y relaciones.
+
+Si recordamos la definición, entidad es una representación de un objeto que guarda información, por ello nos planteamos las siguientes preguntas.
+
+¿Este sustantivo guarda información?
+¿Este sustantivo pertenece a otro?
+
+Para observarlo mejor tomemos el primer sustantivo y respondamos las preguntas.
+
+Pizzería. Si observamos detalladamente en el enunciado la pizzería no es un elemento que guarde información y tampoco hay otro elemento que guarde información de la pizzería, entonces esta no es una entidad.
+
+Pizza. En este caso según el enunciado la pizza tiene características como sabor y tamaño (en este caso serían atributos) por ello podemos decir que Pizza es una entidad.
+
+Tamaño. Como se ha mencionado anteriormente este sustantivo en un atributo, pero si revisamos en el enunciado nos encontramos que se pueden elegir diferentes tipos de tamaño (personal, mediana y grande) cuando esto sucede se dice que el atributo es un dominio, ya que de él se pueden escoger varias opciones.
+
+
 4. Cuando ya tenemos todos identificados, listamos y miramos según la definición que tenemos de los conceptos, si los sustantivos que tenemos son entidades, atributos o elementos que pertenecen al dominio de una entidad.
    
-   ![Sustantivos](https://user-images.githubusercontent.com/47872256/82219500-f8a7d180-98e2-11ea-9acb-4690a6673dba.JPG)
-
+   
 5. Lo siguiente es plasmar en una tabla las entidades que hemos encontrado, ponemos en las columnas y las filas los nombres de las entidades, esto para saber cuáles entidades están relacionadas y cuáles podrían ser los nombres de estas relaciones (cada nombre se representa como un verbo)
 
-    ![TablaEntidades](https://user-images.githubusercontent.com/47872256/82220547-67d1f580-98e4-11ea-99a6-51ad2de71237.JPG)
+    
