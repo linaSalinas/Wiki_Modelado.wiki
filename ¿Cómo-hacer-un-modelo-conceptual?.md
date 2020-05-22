@@ -59,4 +59,4 @@ Tamaño. Como se ha mencionado anteriormente este sustantivo en un atributo, per
    
 5. Lo siguiente es plasmar en una tabla las entidades que hemos encontrado, ponemos en las columnas y las filas los nombres de las entidades, esto para saber cuáles entidades están relacionadas y cuáles podrían ser los nombres de estas relaciones (cada nombre se representa como un verbo)
 
-    ![Captura2](https://user-images.githubusercontent.com/47872256/82698116-d50cc000-9c2f-11ea-859e-29eb8c8070d8.JPG)
+    ![3](https://user-images.githubusercontent.com/47872256/82698116-d50cc000-9c2f-11ea-859e-29eb8c8070d8.JPG)
