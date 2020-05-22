@@ -55,7 +55,8 @@ Tamaño. Como se ha mencionado anteriormente este sustantivo en un atributo, per
 
 4. Cuando ya tenemos todos identificados, listamos y miramos según la definición que tenemos de los conceptos, si los sustantivos que tenemos son entidades, atributos o elementos que pertenecen al dominio de una entidad.
    
+    ![Captura1](https://user-images.githubusercontent.com/47872256/82698065-bc9ca580-9c2f-11ea-9664-37787250987a.JPG)
    
 5. Lo siguiente es plasmar en una tabla las entidades que hemos encontrado, ponemos en las columnas y las filas los nombres de las entidades, esto para saber cuáles entidades están relacionadas y cuáles podrían ser los nombres de estas relaciones (cada nombre se representa como un verbo)
 
-    
+    ![Captura2](https://user-images.githubusercontent.com/47872256/82698116-d50cc000-9c2f-11ea-859e-29eb8c8070d8.JPG)
