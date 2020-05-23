@@ -1,4 +1,4 @@
-
+﻿
 
 _(Utilizando el ejemplo seleccionado se describirán los elementos sintácticos de la notación MER de Chen. Elementos tales como, la representación de una entidad con sus atributos y relaciones, para realizar el respectivo diagrama)_
 
@@ -15,6 +15,12 @@ Estos son los elementos principales del MER las cuales ya hemos estudiado anteri
 
 ![ed](https://user-images.githubusercontent.com/47872256/82722270-b4be1f00-9c8a-11ea-8a23-51f54038b254.png)
 
-Los atributos que son claves principales se representan subrayando su nombre, las relaciones también pueden tener atributos como se puede observar, esta relación se conoce como relación recursiva, este concepto lo desarrollaremos más a fondo en el transcurso de la solución del ejemplo anterior.
+Los atributos que son claves principales se representan subrayando su nombre, las relaciones también pueden tener atributos como se puede observar. Esta relación se conoce como relación recursiva, este concepto lo desarrollaremos más a fondo en el transcurso de la solución del ejemplo anterior.
+
+Diagrama en la notación MER de Chen del ejemplo Pizzería
+
+![MER - Chen](https://user-images.githubusercontent.com/47872256/82741134-baf8dd80-9d14-11ea-8b61-f832f516e481.png)
+
+
 
 
