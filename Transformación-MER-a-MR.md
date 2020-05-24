@@ -2,6 +2,8 @@
 
 ***
 
+_Palabras clave: Llave Foránea, Llave Principal, Tupla, Relación, Dominio, Cardinalidad_
+
 MR significa modelo relacional, en este es donde se representan todas las relaciones que hemos encontrado hasta el momento, está regido por las reglas de identidad (concepto que desarrollaremos más adelante), en el MR percibimos las bases de datos como un conjunto de tablas, en este modelo cada relación y entidad está representada por una tabla, que contiene los atributos de las entidades y las relaciones y las tuplas, que son los valores correspondientes a cada atributo.
 
 ![Modelo_Relacional_Registra](https://user-images.githubusercontent.com/47872256/82767134-b3a40380-9dea-11ea-9845-6af01c91eb75.png)
