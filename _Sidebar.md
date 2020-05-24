@@ -2,9 +2,9 @@
 
 2. [Conceptos importantes](https://github.com/linaSalinas/Wiki_Modelado/wiki/Conceptos-importantes)
 
-3. [¿Por qué diseñar bases de datos?]()
+3. [¿Por qué diseñar bases de datos?](https://github.com/linaSalinas/Wiki_Modelado/wiki/Por-qu%C3%A9-dise%C3%B1ar-una-base-de-datos)
 
-4. [¿Cómo hacer un modelo conceptual?]()
+4. [¿Cómo hacer un modelo conceptual?](https://github.com/linaSalinas/Wiki_Modelado/wiki/C%C3%B3mo-hacer-un-modelo-conceptual)
 
 5. [Sintaxis del MER de Chen](https://github.com/linaSalinas/Wiki_Modelado/wiki/Sintaxis-del-MER-de-Chen.)
 
@@ -18,6 +18,6 @@
 
 10. [Transformación de MR a SQL](https://github.com/linaSalinas/Wiki_Modelado/wiki/Transformaci%C3%B3n-de-MR-a-SQL)
 
-11. [¿Cómo llenar una base de datos?]()
+11. [¿Cómo llenar una base de datos?](https://github.com/linaSalinas/Wiki_Modelado/wiki/C%C3%B3mo-llenar-una-base-de-dato)
 
 12. [Tips para diseñar una base de datos](https://github.com/linaSalinas/Wiki_Modelado/wiki/Tips-para-dise%C3%B1ar-una-base-de-datos.)
