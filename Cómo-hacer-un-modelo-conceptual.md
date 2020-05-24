@@ -26,6 +26,7 @@ Esto nos servirá para identificar entidades, atributos y relaciones. Pero nuest
 Aquí tenemos algunos de los sustantivos identificados
 
 | Pizzeria | Pizza | Libreta de pedidos |
+|---|---|---|
 | Menú | Restaurante | Cliente |
 | Sabor | Tamaño | Dueño |
 | Jugo Natural | Precio | Empleado |
