@@ -62,6 +62,7 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 5. Macer una matriz y encontrar verbos que unen las entidades. Esto nos ayudará a encontrar las relaciones entre las entidades. También, haz la relación usando palabras que me indiquen cantidades, como por ejemplo _“un pedido tiene una o más pizzas”_ y en sentido contrario; _“una pizza puede estar en uno o más pedidos”_. **Nótese** que el primero siempre está en singular, pues las relaciones siempre se leen así. A continuación la matriz con las respectivas relaciones del ejemplo. Para entender mejor la matriz, lea por filas.
 
 | Entidades | **Pizza** | **Cliente** | **Jugo** | **Empleado** | **Tarjeta** | **Pedido** | **Sobrino** |
+|---|---|---|---|---|---|---|---|
 | **Pizza** |  |  |  |  |  | pertenece a un |  |
 | **Cliente** |  |  |  |  |  | realiza uno o más |  |
 | **Jugo** |  |  |  |  |  | pertenece a un |  |
@@ -79,6 +80,7 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 6. Asignar atributos. Ahora solo queda asignar los atributos que tiene cada entidad e identificar cual de estos es su llave primaria. Recuerde que la llave primaria es el identificador de la identidad, cada representación de la entidad debe tener uno diferente, en otras palabras, la llave principal es como la cédula de las entidades, en el siguiente cuadro las llaves están subrayadas.
 
 | **Pizza** | **Cliente** | **Jugo** | **Empleado** | **Tarjeta** | **Pedido** | **Sobrino** |
+|---|---|---|---|---|---|---|
 | Sabor | <u>Teléfono | Sabor | <u>Código | <u>Teléfono | Fecha | Cumpleaños |
 | Tamaño | Dirección | Embase | ID | Puntos | Tipo de servicio | Nombre |
 | <u>Código |  | Endulce | Email |  | <u>Código | Personaje |
