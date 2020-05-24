@@ -1,4 +1,4 @@
-**_Se dará una definición formal y clara acerca de los principales conceptos usados al diseñar una base de datos_**
+﻿**_Se dará una definición formal y clara acerca de los principales conceptos usados al diseñar una base de datos_**
 
 
 
@@ -31,6 +31,10 @@
 * **Tabla:** Es un elemento visual con el cual se grafican los elementos de las entidades y relaciones, cada columna de la entidad es un atributo y cada fila de la tabla es llamada tupla. En el caso de las relaciones las tablas contienen las llaves principales de las entidades que están relacionadas.
 
 * **Tupla:** Estas son conjuntos de atributos correspondientes a cada entidad.
+
+* **Cardinalidad:** La cardinalidad de una relación es el numero de tuplas que contiene esta, hay varios tipos 1:1 (relación uno a uno), 1:N (relación de uno a muchos), M:N (relación de muchos a muchos).
+
+* **Dominio:** Conjunto de valores permitidos para uno o mas atributos, es como una restricción que se hace para tener un intervalo de valores de os cuales se puede seleccioner uno o varios.
 
 
 ***
