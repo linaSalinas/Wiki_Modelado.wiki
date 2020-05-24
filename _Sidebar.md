@@ -18,6 +18,6 @@
 
 10. [Transformación de MR a SQL](https://github.com/linaSalinas/Wiki_Modelado/wiki/Transformaci%C3%B3n-de-MR-a-SQL)
 
-11. [¿Cómo llenar una base de datos?](https://github.com/linaSalinas/Wiki_Modelado/wiki/C%C3%B3mo-llenar-una-base-de-dato)
+11. [¿Cómo llenar una base de datos?](https://github.com/linaSalinas/Wiki_Modelado/wiki/C%C3%B3mo-llenar-una-base-de-datos)
 
 12. [Tips para diseñar una base de datos](https://github.com/linaSalinas/Wiki_Modelado/wiki/Tips-para-dise%C3%B1ar-una-base-de-datos.)
