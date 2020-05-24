@@ -25,15 +25,10 @@ Para este ejemplo el **objetivo** es: llevar la contabilidad de la pizzería y g
 Esto nos servirá para identificar entidades, atributos y relaciones. Pero nuestro objetivo principal en este punto es identificar las entidades.
 Aquí tenemos algunos de los sustantivos identificados
 
-|-----------------|-----------------|-----------------|
 | Pizzeria | Pizza | Libreta de pedidos |
-|-----------------|-----------------|-----------------|
 | Menú | Restaurante | Cliente |
-|-----------------|-----------------|-----------------|
 | Sabor | Tamaño | Dueño |
-|-----------------|-----------------|-----------------|
 | Jugo Natural | Precio | Empleado |
-|-----------------|-----------------|-----------------|
 
 Cuando listamos los sustantivos debemos plantearnos una serie de preguntas que nos ayudarán a descubrir cuáles de ellos son entidades.
 
@@ -66,23 +61,14 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 5. Macer una matriz y encontrar verbos que unen las entidades. Esto nos ayudará a encontrar las relaciones entre las entidades. También, haz la relación usando palabras que me indiquen cantidades, como por ejemplo _“un pedido tiene una o más pizzas”_ y en sentido contrario; _“una pizza puede estar en uno o más pedidos”_. **Nótese** que el primero siempre está en singular, pues las relaciones siempre se leen así. A continuación la matriz con las respectivas relaciones del ejemplo. Para entender mejor la matriz, lea por filas.
 
 | Entidades | **Pizza** | **Cliente** | **Jugo** | **Empleado** | **Tarjeta** | **Pedido** | **Sobrino** |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | **Pizza** |  |  |  |  |  | pertenece a un |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | **Cliente** |  |  |  |  |  | realiza uno o más |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | **Jugo** |  |  |  |  |  | pertenece a un |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | **Empleado** |  |  |  | tiene a cargo uno o más |  | toma uno o más |  |
-| |  |  |  | -------- |  |  |  |
-| |  |  |  | está a cargo de un |  |  |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
+| **Empleado** |  |  |  | está a cargo de un |  |  |  |
 | **Tarjeta** |  |  |  |  |  | los puntos son registrados por uno o más | tiene asociado uno o más |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | **Pedido** | tiene una o más | es realizado por un | tiene uno o más | es tomado por un | registra los puntos en una |  |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | **Sobrino** |  |  |  |  | esta asociado a una |  |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 
 **Aclaraciones**
 * Si bien es cierto que el cliente selecciona las pizzas y el jugo, no son relaciones directas entre estas entidades, pues una interpretación correcta de esto es que el cliente realiza el pedido y el pedido es el que relaciona las pizzas y el jugo.
@@ -92,17 +78,11 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 6. Asignar atributos. Ahora solo queda asignar los atributos que tiene cada entidad e identificar cual de estos es su llave primaria. Recuerde que la llave primaria es el identificador de la identidad, cada representación de la entidad debe tener uno diferente, en otras palabras, la llave principal es como la cédula de las entidades, en el siguiente cuadro las llaves están subrayadas.
 
 | **Pizza** | **Cliente** | **Jugo** | **Empleado** | **Tarjeta** | **Pedido** | **Sobrino** |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | Sabor | <u>Teléfono | Sabor | <u>Código | <u>Teléfono | Fecha | Cumpleaños |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | Tamaño | Dirección | Embase | ID | Puntos | Tipo de servicio | Nombre |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 | <u>Código |  | Endulce | Email |  | <u>Código | Personaje |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 |  |  | <u>Código | Teléfono |  |  |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 |  |  |  | Cumpleaños |  |  |  |
-|---------|---------|---------|---------|---------|---------|---------|---------|
 
 **Nota**
 Muchas veces el enunciado no nos indica que la entidad tiene un código único, pero podemos identificar que la entidad necesita uno. También es cierto que hay ocasiones en las que una entidad no tiene llave primaria; estas son las entidades débiles, en este caso es sobrino es una entidad débil, pues no la necesita debido a que los sobrinos solo existen si existe la tarjeta, y en el sistema no es importante tener una lista con todos los sobrinos y hacer búsqueda individual de ellos; como si sería importante hacer esta búsqueda con los clientes. Si aún no queda claro la entidad débil vamos con la siguiente sección en la cual será más sencillo entenderlo.
