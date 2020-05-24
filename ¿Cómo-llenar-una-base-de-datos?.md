@@ -1,0 +1,1 @@
+_**A partir del código en SQL del ejemplo se explicará cómo llenar una base de datos usando la palabra reservada INSERT. Además, se mostrarán algunas entradas no válidas para realizar el llenado y la explicación para invalidez de dichas entradas**_
