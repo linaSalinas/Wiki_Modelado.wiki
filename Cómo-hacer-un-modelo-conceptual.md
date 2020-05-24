@@ -51,13 +51,13 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
  
 4. Listar las entidades. Ahora ya debemos tener claro cuales son las entidades, así que vamos a hacer más visible el trabajo realizado. A continuación las entidades identificadas del ejemplo:
 
-	Pizza
-	Cliente
-	Jugo
-	Empleado
-	Tarjeta
-	Pedido
-	Sobrino
+- Pizza
+- Cliente
+- Jugo
+- Empleado
+- Tarjeta
+- Pedido
+- Sobrino
 
 5. Macer una matriz y encontrar verbos que unen las entidades. Esto nos ayudará a encontrar las relaciones entre las entidades. También, haz la relación usando palabras que me indiquen cantidades, como por ejemplo _“un pedido tiene una o más pizzas”_ y en sentido contrario; _“una pizza puede estar en uno o más pedidos”_. **Nótese** que el primero siempre está en singular, pues las relaciones siempre se leen así. A continuación la matriz con las respectivas relaciones del ejemplo. Para entender mejor la matriz, lea por filas.
 
@@ -86,8 +86,20 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 | <u>Código |  | Endulce | Email |  | <u>Código | Personaje |
 |  |  | <u>Código | Teléfono |  |  |  |
 |  |  |  | Cumpleaños |  |  |  |
+|  |  |  | Rol |  |  |  |
+
+**Realiza** es una relación, pero tiene el atributo hora
 
 **Nota**
 Muchas veces el enunciado no nos indica que la entidad tiene un código único, pero podemos identificar que la entidad necesita uno. También es cierto que hay ocasiones en las que una entidad no tiene llave primaria; estas son las entidades débiles, en este caso es sobrino es una entidad débil, pues no la necesita debido a que los sobrinos solo existen si existe la tarjeta, y en el sistema no es importante tener una lista con todos los sobrinos y hacer búsqueda individual de ellos; como si sería importante hacer esta búsqueda con los clientes. Si aún no queda claro la entidad débil vamos con la siguiente sección en la cual será más sencillo entenderlo.
+
+7. Identificar dominios. Es posible que sea necesario definir algunos dominios para ciertos atributos. Esto ocurre cuando hay opciones especificar para un atributo. En este caso tenemos:
+
+| Rol Empleado | Tipo de Servicio |
+|---|---|
+| Jefe | Restaurante |
+| Compañero | Llevar |
+|  | Domicilio |
+
 
 ***
