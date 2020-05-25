@@ -1,5 +1,6 @@
 ﻿**_Planteamiento y especificación del ejemplo._**
 
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/Por-qu%C3%A9-dise%C3%B1ar-una-base-de-datos)
 ***
 El modelo conceptual cuando estamos desarrollando una base de datos es muy importante, es el momento en el que identificamos los elementos importantes que contendrá nuestra base de datos. Con la finalidad mostrar detalladamente como funciona hemos elegido un ejemplo para ilustrar el paso a paso que se debe seguir al momento de diseñar el modelo conceptual.
 
@@ -14,14 +15,14 @@ Para el dueño de la pizzería es importante saber la fecha del pedido y quién 
 Cada tarjeta tiene asociados un grupo de sobrinos que pueden ganar puntos con sus compras y a quienes ``El Tío Sam'' recompensa en el día de su cumpleaños con una pizza personal y una tarjeta de felicitación personalizada (con nombre propio y personaje favorito).
 
 A continuación explicaremos el paso a paso de como construir el modelo conceptual para este ejemplo:
-
-1. Leer detalladamente el enunciado del problema.
-
-2. Especificar el objetivo de la aplicación (esto con el fin de contextualizarnos sobre el qué, para qué, por qué entre otros de lo que desarrollaremos) Esto nos ayudará a mantener el camino y resolver dudas que nos puedan generar en un futuro, pues con el objetivo claro estableceremos si lo que estamos construyendo va acorde con dicho objetivo.
+***
+**1.** Leer detalladamente el enunciado del problema.
+***
+**2.** Especificar el objetivo de la aplicación (esto con el fin de contextualizarnos sobre el qué, para qué, por qué entre otros de lo que desarrollaremos) Esto nos ayudará a mantener el camino y resolver dudas que nos puedan generar en un futuro, pues con el objetivo claro estableceremos si lo que estamos construyendo va acorde con dicho objetivo.
 **recuerde** que estamos modelando la base de datos para tal aplicativo, **no** estamos modelando el aplicativo, por esto es importante tener en cuenta cual es la información importante que debemos guardar
 Para este ejemplo el **objetivo** es: llevar la contabilidad de la pizzería y guardar la información de sus clientes, de los pedidos que ellos realizan y de sus empleados.
-
-3. Identificar todos los sustantivos que contenga el enunciado y listarlos (esto se puede realizar en una tabla)
+***
+**3.** Identificar todos los sustantivos que contenga el enunciado y listarlos (esto se puede realizar en una tabla)
 Esto nos servirá para identificar entidades, atributos y relaciones. Pero nuestro objetivo principal en este punto es identificar las entidades.
 Aquí tenemos algunos de los sustantivos identificados
 
@@ -36,20 +37,22 @@ Cuando listamos los sustantivos debemos plantearnos una serie de preguntas que n
 Si recordamos la definición, entidad es una representación de un objeto que guarda información, por ello nos planteamos las siguientes preguntas.
 
 ¿Este sustantivo guarda información? si guarda información es probable que sea una entidad. 
-**Cuidado** no todo lo que guarda información es una entidad, también es posible que sea una relación.
+**CUIDADO**  no todo lo que guarda información es una entidad, también es posible que sea una relación.
 ¿Este sustantivo pertenece a otro? si pertenece a otro es un atributo
 
 Para entenderlo mejor, usemos el primer sustantivo y respondamos las preguntas.
 
-_Pizzería_. Si observamos detalladamente en el enunciado la pizzería no es un elemento que guarde información y tampoco hay otro elemento que guarde información de la pizzería, entonces esta no es una entidad.
+**_`Pizzería`_**. Si observamos detalladamente en el enunciado la pizzería no es un elemento que guarde información y tampoco hay otro elemento que guarde información de la pizzería, entonces esta no es una entidad.
 
-_Pizza_. En este caso según el enunciado la pizza tiene características como sabor y tamaño (en este caso serían atributos) por ello podemos decir que Pizza es una entidad.
+**_`Pizza_`**. En este caso según el enunciado la pizza tiene características como sabor y tamaño (en este caso serían atributos) por ello podemos decir que Pizza es una entidad.
 
-_Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, pero si revisamos en el enunciado nos encontramos que se pueden elegir diferentes tipos de tamaño (personal, mediana y grande) cuando esto sucede se dice que el atributo es un dominio, ya que de él se pueden escoger varias opciones previamente establecidas.
+**_`Tamaño`_**. Como se ha mencionado anteriormente este sustantivo en un atributo, pero si revisamos en el enunciado nos encontramos que se pueden elegir diferentes tipos de tamaño (personal, mediana y grande) cuando esto sucede se dice que el atributo es un dominio, ya que de él se pueden escoger varias opciones previamente establecidas.
 
-**Recomendación** Explica cada uno de los sustantivos, porque lo consideras entidad y porque no.
- 
-4. Listar las entidades. Ahora ya debemos tener claro cuales son las entidades, así que vamos a hacer más visible el trabajo realizado. A continuación las entidades identificadas del ejemplo:
+### **RECOMENDACIÓN** 
+Explica cada uno de los sustantivos, porque lo consideras entidad y porque no.
+***
+
+**4.** Listar las entidades. Ahora ya debemos tener claro cuales son las entidades, así que vamos a hacer más visible el trabajo realizado. A continuación las entidades identificadas del ejemplo:
 
 - Pizza
 - Cliente
@@ -58,8 +61,8 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 - Tarjeta
 - Pedido
 - Sobrino
-
-5. Macer una matriz y encontrar verbos que unen las entidades. Esto nos ayudará a encontrar las relaciones entre las entidades. También, haz la relación usando palabras que me indiquen cantidades, como por ejemplo _“un pedido tiene una o más pizzas”_ y en sentido contrario; _“una pizza puede estar en uno o más pedidos”_. **Nótese** que el primero siempre está en singular, pues las relaciones siempre se leen así. A continuación la matriz con las respectivas relaciones del ejemplo. Para entender mejor la matriz, lea por filas.
+***
+**5.** Macer una matriz y encontrar verbos que unen las entidades. Esto nos ayudará a encontrar las relaciones entre las entidades. También, haz la relación usando palabras que me indiquen cantidades, como por ejemplo _“un pedido tiene una o más pizzas”_ y en sentido contrario; _“una pizza puede estar en uno o más pedidos”_. **Nótese** que el primero siempre está en singular, pues las relaciones siempre se leen así. A continuación la matriz con las respectivas relaciones del ejemplo. Para entender mejor la matriz, lea por filas.
 
 | Entidades | **Pizza** | **Cliente** | **Jugo** | **Empleado** | **Tarjeta** | **Pedido** | **Sobrino** |
 |---|---|---|---|---|---|---|---|
@@ -72,12 +75,12 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 | **Pedido** | tiene una o más | es realizado por un | tiene uno o más | es tomado por un | registra los puntos en una |  |  |
 | **Sobrino** |  |  |  |  | esta asociado a una |  |  |
 
-**Aclaraciones**
+### **Aclaraciones**
 * Si bien es cierto que el cliente selecciona las pizzas y el jugo, no son relaciones directas entre estas entidades, pues una interpretación correcta de esto es que el cliente realiza el pedido y el pedido es el que relaciona las pizzas y el jugo.
 * Los puntos en la tarjeta se suman a partir de los pedidos realizados a domicilio, por esto la relación de la tarjeta es con pedido y no es directa con el cliente. Además, los puntos de la tarjeta se suman si el pedido lo realiza algún familiar del cliente, no necesariamente el cliente, solo necesita el mismo número de teléfono.
 * Note que una entidad puede tener relación con ella misma.
-
-6. Asignar atributos. Ahora solo queda asignar los atributos que tiene cada entidad e identificar cual de estos es su llave primaria. Recuerde que la llave primaria es el identificador de la identidad, cada representación de la entidad debe tener uno diferente, en otras palabras, la llave principal es como la cédula de las entidades, en el siguiente cuadro las llaves están subrayadas.
+***
+***6.** Asignar atributos. Ahora solo queda asignar los atributos que tiene cada entidad e identificar cual de estos es su llave primaria. Recuerde que la llave primaria es el identificador de la identidad, cada representación de la entidad debe tener uno diferente, en otras palabras, la llave principal es como la cédula de las entidades, en el siguiente cuadro las llaves están subrayadas.
 
 | **Pizza** | **Cliente** | **Jugo** | **Empleado** | **Tarjeta** | **Pedido** | **Sobrino** |
 |---|---|---|---|---|---|---|
@@ -88,12 +91,12 @@ _Tamaño_. Como se ha mencionado anteriormente este sustantivo en un atributo, p
 |  |  |  | Cumpleaños |  |  |  |
 |  |  |  | Rol |  |  |  |
 
-**Realiza** es una relación, pero tiene el atributo hora
+**`REALIZA`** es una relación, pero tiene el atributo hora
 
-**Nota**
+### **Nota**
 Muchas veces el enunciado no nos indica que la entidad tiene un código único, pero podemos identificar que la entidad necesita uno. También es cierto que hay ocasiones en las que una entidad no tiene llave primaria; estas son las entidades débiles, en este caso es sobrino es una entidad débil, pues no la necesita debido a que los sobrinos solo existen si existe la tarjeta, y en el sistema no es importante tener una lista con todos los sobrinos y hacer búsqueda individual de ellos; como si sería importante hacer esta búsqueda con los clientes. Si aún no queda claro la entidad débil vamos con la siguiente sección en la cual será más sencillo entenderlo.
-
-7. Identificar dominios. Es posible que sea necesario definir algunos dominios para ciertos atributos. Esto ocurre cuando hay opciones especificar para un atributo. En este caso tenemos:
+***
+**7.** Identificar dominios. Es posible que sea necesario definir algunos dominios para ciertos atributos. Esto ocurre cuando hay opciones especificar para un atributo. En este caso tenemos:
 
 | Rol Empleado | Tipo de Servicio |
 |---|---|
@@ -101,5 +104,5 @@ Muchas veces el enunciado no nos indica que la entidad tiene un código único, 
 | Compañero | Llevar |
 |  | Domicilio |
 
-
 ***
+[Siguiente](https://github.com/linaSalinas/Wiki_Modelado/wiki/Sintaxis-del-MER-de-Chen.)
