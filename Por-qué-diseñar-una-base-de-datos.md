@@ -1,7 +1,6 @@
 **_Explicación de la importancia de las bases de datos y por qué es importante tener diseños preliminares_**
 
 [Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/Conceptos-importantes)
-
 ***
 
 Realizar un correcto diseño de una base de datos permite:
