@@ -1,5 +1,7 @@
 **_Explicación de la importancia de las bases de datos y por qué es importante tener diseños preliminares_**
 
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/Conceptos-importantes)
+
 ***
 
 Realizar un correcto diseño de una base de datos permite:
@@ -9,3 +11,6 @@ Realizar un correcto diseño de una base de datos permite:
 
 Cabe agregar que, la manipulación de los datos es importante para cualquier empresa, pues si se hace correctamente, permite a la empresa analizar a sus clientes y potenciar sus ventas. 
 
+***
+
+[Siguiente](https://github.com/linaSalinas/Wiki_Modelado/wiki/C%C3%B3mo-hacer-un-modelo-conceptual)
