@@ -14,9 +14,7 @@ En la notación de Chen las entidades, atributos y relaciones son más visibles,
 
 En el caso de la entidad recursiva Empleado
 
-![Recursivo](https://user-images.githubusercontent.com/47872256/82772126-dc84c280-9e03-11ea-8869-7a9e95d5e17a.png)
-
-![Pata_de_Gallina_Recursivo](https://user-images.githubusercontent.com/47872256/82772128-e0184980-9e03-11ea-9fac-edb17b16a729.png)
+![Recursivo (1)](https://user-images.githubusercontent.com/47872256/82772814-f7583680-9e05-11ea-9a55-a6d54841b317.png) ![Pata_de_Gallina_Recursivo](https://user-images.githubusercontent.com/47872256/82772128-e0184980-9e03-11ea-9fac-edb17b16a729.png)
 
 En la notación de Chen vemos más elementos que en la notación pata gallina, como se mencionó anteriormente puede leerse con más facilidad la cardinalidad entre las relaciones
 
