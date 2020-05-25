@@ -31,8 +31,6 @@ En nuestro diseño mayoría de las relaciones son _binarias_, estas relaciones s
 ![Modificación MER - Chen](https://user-images.githubusercontent.com/47872256/82760662-aff88880-9dba-11ea-9508-d83e44c59731.png)
 
 Para efectos de una explicación más amplia seguiremos usando el primer diseño en el resto de la wiki.
-
-
-
-
+***
+[Siguiente](https://github.com/linaSalinas/Wiki_Modelado/wiki/Sintaxis-del-MER-en-la-notaci%C3%B3n-pata-de-gallina)
 
