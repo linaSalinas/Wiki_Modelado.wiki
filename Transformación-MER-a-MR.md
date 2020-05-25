@@ -5,6 +5,16 @@ _Palabras clave: Llave Foránea, Llave Principal, Tupla, Relación, Dominio, Car
 
 MR significa Modelo Relacional, en este es donde se representan todas las relaciones que hemos encontrado hasta el momento, está regido por las [Reglas de Identidad](https://github.com/linaSalinas/Wiki_Modelado/wiki/Restricciones-de-integridad). En el MR percibimos las bases de datos como un conjunto de tablas, en este modelo cada relación y entidad está representada por una tabla, que contiene los atributos de las entidades, las relaciones y las tuplas, que son los valores correspondientes a cada atributo.
 
+Para identificar la cardinalidad debemos tener en cuenta lo siguiente 
+
+![Untitled Diagram (4)](https://user-images.githubusercontent.com/47872256/82771025-4f8c3a00-9e00-11ea-94fd-3203f4886a78.png)
+
+
+Para identificar obligatoriedad debemos tener en cuenta
+
+![Untitled Diagram (5)](https://user-images.githubusercontent.com/47872256/82771140-9d08a700-9e00-11ea-9ccb-e71ce17971a0.png)
+
+
 Una `Entidad en MR` se ve como lo muestra la imagen. P indica cual es la llave primaria, lo que esta en verde especifica el tipo de dato del atributo. Adicionalmente en el apartado inferior indica cual es el atributo que se utiliza como llave primaria de la entidad `PIZZA_PK(ID_PIZZA)`
 
 ![Modelo_Relacional_Pizza](https://github.com/linaSalinas/Wiki_Modelado/blob/master/Images/Modelo_Relacional_Pizza.PNG)
