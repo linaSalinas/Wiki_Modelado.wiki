@@ -1,5 +1,6 @@
-﻿_(Utilizando el ejemplo seleccionado se describirán los elementos sintácticos de la notación pata de gallina.)_
+﻿_**Utilizando el ejemplo seleccionado se describirán los elementos sintácticos de la notación pata de gallina.**_
 
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/Sintaxis-del-MER-de-Chen.)
 ***
 
 
@@ -43,4 +44,5 @@ A continuación el diseño completo del ejemplo de Pizzeria en notación Pata de
 
 ![Pata_de_Gallina_completo](https://user-images.githubusercontent.com/47872256/82765169-ef829d00-9dd9-11ea-8fd6-5edacc6ec19d.png)
 
-
+***
+[Siguiente](https://github.com/linaSalinas/Wiki_Modelado/wiki/Notaci%C3%B3n-de-Chen-vs.-Notaci%C3%B3n-pata-de-gallina)
