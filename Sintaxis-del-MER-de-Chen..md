@@ -1,11 +1,6 @@
-﻿
+**_Utilizando el ejemplo seleccionado se describirán los elementos sintácticos de la notación MER de Chen. Elementos tales como, la representación de una entidad con sus atributos y relaciones, para realizar el respectivo diagrama_**
 
-_(Utilizando el ejemplo seleccionado se describirán los elementos sintácticos de la notación MER de Chen. Elementos tales como, la representación de una entidad con sus atributos y relaciones, para realizar el respectivo diagrama)_
-
-
-***
-
-
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/C%C3%B3mo-hacer-un-modelo-conceptual)
 ***
 Chen era un científico informático y profesor de ciencias de la computación en la universidad Estatal de Louisiana, desarrollo el modelo de relaciones entre entidades en 1976, esto es lo que hoy conocemos como modelo entidad-relación (MER).
 El MER es como un idioma en el que se modelan las bases de datos, y como todo idioma tiene su sintaxis.
