@@ -1,4 +1,6 @@
-_(Enunciar y explicar las restricciones de integridad haciendo uso del ejemplo.)_
+_**Enunciar y explicar las restricciones de integridad haciendo uso del ejemplo.**_
+
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/Transformaci%C3%B3n-MER-a-MR)
 
 ***
 
@@ -13,3 +15,6 @@ Las restricciones de integridad aseguran que los datos dentro de la base de dato
 * **Restricciones generales.** El usuario o los administradores de la base de datos pueden crear restricciones adicionales a la base de datos.
 
 **Nulo:** representa un valor para un atributo que actualmente es desconocido o no aplicable en una tupla.
+
+***
+[Siguiente](https://github.com/linaSalinas/Wiki_Modelado/wiki/Transformaci%C3%B3n-de-MR-a-SQL)
