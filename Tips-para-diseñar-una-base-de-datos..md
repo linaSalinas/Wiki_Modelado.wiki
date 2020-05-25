@@ -1,4 +1,6 @@
-﻿_(Se agregarán ciertas recomendaciones que se deben tener en cuenta al momento de diseñar una base de datos.)_
+﻿_**Se agregarán ciertas recomendaciones que se deben tener en cuenta al momento de diseñar una base de datos.**_
+
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/C%C3%B3mo-llenar-una-base-de-datosO)
 
 ***
 
