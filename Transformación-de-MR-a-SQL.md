@@ -6,6 +6,11 @@ Insertar tabla: dominios de datos.**_
 
 ***
 
+<pre>
+</pre>
+
+[Editor SQL online](http://sqlfiddle.com/#!7/9eecb7)
+
 [Código completo a SQL](https://github.com/linaSalinas/Wiki_Modelado/blob/master/Pizzeria_Datamodeler/Pizzeria.ddl)
 
 ***
