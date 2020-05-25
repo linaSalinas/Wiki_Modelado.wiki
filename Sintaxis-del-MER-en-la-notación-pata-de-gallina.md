@@ -26,21 +26,21 @@ Las `entidades recursivas en Pata de Gallina` funcionan de la misma forma, pero 
 
 ![Pata_de_Gallina_Recursivo](https://user-images.githubusercontent.com/47872256/82765182-05905d80-9dda-11ea-8301-8fc883b6feab.png)
 
-Puesto que la notación Pata de Gallina solo maneja relaciones binarias, las `relaciones n-arias` no existe, pero es posible modelarlas. Para esto se crea una nueva entidad que cumplira la función de relacionar las entidades usando unicamente relaciones binarias.
+Puesto que la notación Pata de Gallina solo maneja relaciones binarias, las `relaciones n-arias` no existe, pero es posible modelarlas. Para esto se crea una nueva entidad que cumplirá la función de relacionar las entidades usando únicamente relaciones binarias.
 
-En nuestro ejemplo la entidad _"relación"_ llamda Registra, tiene 3 relaciones:
+En nuestro ejemplo la entidad _"relación"_ llamada Registra, tiene 3 relaciones:
 
-* _Empleado:: una relacion 1:N lo cual indica que un Empleado puede haber realizado muchos registros de un pedido, y un Registra solo puede tener una referencia con Empleado, quiere decir que un Registro solo es tomado por un Empleado. 
+* `EMPLEADO`: una relación 1:N lo cual indica que un Empleado puede haber realizado muchos registros de un pedido, y un Registra solo puede tener una referencia con Empleado, quiere decir que un Registro solo es tomado por un Empleado. 
 
-* _Cliente_: una relación 1:N, indicando que un Cliente puede realizar muchos pedidos, osea que puede tener muchos Registros con su referencia. Pero, un Registra solo puede referenciar a un Cliente.
+* `CLIENTE`: una relación 1:N, indicando que un Cliente puede realizar muchos pedidos, osea que puede tener muchos Registros con su referencia. Pero, un Registra solo puede referenciar a un Cliente.
 
-* _Pedido_: una relación 1:1, esta relación indica que un Pedido solo puede tener una referencia de un Registra y un Registra solo una referencia de Pedido. Esta relación modifica a la Entidad Pedido y agrega la llave primaria de Registra como atributo.
+* `PEDIDO`: una relación 1:1, esta relación indica que un Pedido solo puede tener una referencia de un Registra y un Registra solo una referencia de Pedido. Esta relación modifica a la Entidad Pedido y agrega la llave primaria de Registra como atributo.
 
 En el siguiente apartado miraremos más a fondo la modificación de las Entidades cuando se hacen las relaciones y las tablas que estas relaciones generan. Recordemos que una entidad en una base de datos no es más que una tabla.
 
 ![Pata_de_Gallina_Ternaria](https://user-images.githubusercontent.com/47872256/82765206-383a5600-9dda-11ea-9f3e-43f75fe4b949.png)
 
-A continuación el diseño completo del ejemplo de Pizzeria en notación Pata de Gallina
+A continuación el diseño completo del ejemplo de Pizzería en notación Pata de Gallina
 
 ![Pata_de_Gallina_completo](https://user-images.githubusercontent.com/47872256/82765169-ef829d00-9dd9-11ea-8fd6-5edacc6ec19d.png)
 
