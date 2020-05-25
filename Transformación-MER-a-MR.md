@@ -15,25 +15,7 @@ Una `Relacion 1:N en MR` se representa como una tabla extra cuyos atributos son 
 
 En el caso de las `relaciones recursivas`, en este ejemplo es Empleado, se puede observar que el ID del empleado es la llave principal y que hay un nuevo atributo EMPLEADO_ID_EMPLEADO que es una llave foránea la cual se agrega debido a la relación recursiva.
 
-<<<<<<< HEAD
 ![Modelo_Relacional_Empleado](https://github.com/linaSalinas/Wiki_Modelado/blob/master/Images/Modelo_Relacional_Empleado.PNG)
-=======
-Para identificar la cardinalidad debemos tener en cuenta lo siguiente 
-
-![Untitled Diagram (4)](https://user-images.githubusercontent.com/47872256/82771025-4f8c3a00-9e00-11ea-94fd-3203f4886a78.png)
-
-
-Para identificar obligatoriedad debemos tener en cuenta
-
-![Untitled Diagram (5)](https://user-images.githubusercontent.com/47872256/82771140-9d08a700-9e00-11ea-9ccb-e71ce17971a0.png)
-
-
-
-
-
-
-![Modelo_Relacional_Registra](https://user-images.githubusercontent.com/47872256/82767134-b3a40380-9dea-11ea-9845-6af01c91eb75.png)
->>>>>>> 9772571b36b1f1f37d2539da3e7df2540571aff2
 
 Para las `relaciones N:M` se crea una tabla como la de la siguiente imagen. Es igual a la Relacion 1:N, la diferencia real esta en el código de SQL; pues una relación N:M podra tener repeticion de cualquiera de las llaves fonareas en las tuplas, mientras que la relación 1:N solo podra estar repetida la llave de la Entidad hacia la cual tiene 1. Pero, en ninguno de los dos casos puede existir una tupla exactamente igual; esto por las [reglas de integridad](https://github.com/linaSalinas/Wiki_Modelado/wiki/Restricciones-de-integridad).
 
