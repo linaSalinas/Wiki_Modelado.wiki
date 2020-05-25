@@ -17,6 +17,9 @@ Para identificar obligatoriedad debemos tener en cuenta
 
 
 
+
+
+
 ![Modelo_Relacional_Registra](https://user-images.githubusercontent.com/47872256/82767134-b3a40380-9dea-11ea-9845-6af01c91eb75.png)
 
 En este caso tenemos la relación _Registra_ que representa la relación ternaria entre las entidades Empleado-Cliente-Pedido, esta relación tiene como atributo a Hora y también las  _llaves foráneas_ que son las _llaves primarias_ de las entidades que están relacionadas, esta propiedad siempre se debe cumplir en el MR. En este caso las llaves foráneas están acompañadas por una  pequeña F al lado izquierdo de su nombre.
