@@ -80,7 +80,7 @@ Explica cada uno de los sustantivos, porque lo consideras entidad y porque no.
 * Los puntos en la tarjeta se suman a partir de los pedidos realizados a domicilio, por esto la relación de la tarjeta es con pedido y no es directa con el cliente. Además, los puntos de la tarjeta se suman si el pedido lo realiza algún familiar del cliente, no necesariamente el cliente, solo necesita el mismo número de teléfono.
 * Note que una entidad puede tener relación con ella misma.
 ***
-***6.** Asignar atributos. Ahora solo queda asignar los atributos que tiene cada entidad e identificar cual de estos es su llave primaria. Recuerde que la llave primaria es el identificador de la identidad, cada representación de la entidad debe tener uno diferente, en otras palabras, la llave principal es como la cédula de las entidades, en el siguiente cuadro las llaves están subrayadas.
+**6.** Asignar atributos. Ahora solo queda asignar los atributos que tiene cada entidad e identificar cual de estos es su llave primaria. Recuerde que la llave primaria es el identificador de la identidad, cada representación de la entidad debe tener uno diferente, en otras palabras, la llave principal es como la cédula de las entidades, en el siguiente cuadro las llaves están subrayadas.
 
 | **Pizza** | **Cliente** | **Jugo** | **Empleado** | **Tarjeta** | **Pedido** | **Sobrino** |
 |---|---|---|---|---|---|---|
