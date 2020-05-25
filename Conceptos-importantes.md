@@ -1,9 +1,8 @@
 ﻿**_Se dará una definición formal y clara acerca de los principales conceptos usados al diseñar una base de datos_**
-
-
-
 ***
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/Introducci%C3%B3n)
 
+[Siguiente](https://github.com/linaSalinas/Wiki_Modelado/wiki/Por-qu%C3%A9-dise%C3%B1ar-una-base-de-datos)
 * **Dato:** elemento básico.
 
 * **Registro:** Grupo de características de un elemento
@@ -36,5 +35,8 @@
 
 * **Dominio:** Conjunto de valores permitidos para uno o mas atributos, es como una restricción que se hace para tener un intervalo de valores de os cuales se puede seleccioner uno o varios.
 
-
 ***
+
+[Anterior](https://github.com/linaSalinas/Wiki_Modelado/wiki/Introducci%C3%B3n)
+
+[Siguiente](https://github.com/linaSalinas/Wiki_Modelado/wiki/Por-qu%C3%A9-dise%C3%B1ar-una-base-de-datos)
