@@ -29,11 +29,11 @@ Puesto que la notación Pata de Gallina solo maneja relaciones binarias, las `re
 
 En nuestro ejemplo la entidad _"relación"_ llamda Registra, tiene 3 relaciones:
 
-* Empleado, una relacion 1:N lo cual indica que un Empleado puede haber realizado muchos registros de un pedido, y un Registra solo puede tener una referencia con Empleado, quiere decir que un Registro solo es tomado por un Empleado. 
+* _Empleado:: una relacion 1:N lo cual indica que un Empleado puede haber realizado muchos registros de un pedido, y un Registra solo puede tener una referencia con Empleado, quiere decir que un Registro solo es tomado por un Empleado. 
 
-* Cliente: una relación 1:N, indicando que un Cliente puede realizar muchos pedidos, osea que puede tener muchos Registros con su referencia. Pero, un Registra solo puede referenciar a un Cliente.
+* _Cliente_: una relación 1:N, indicando que un Cliente puede realizar muchos pedidos, osea que puede tener muchos Registros con su referencia. Pero, un Registra solo puede referenciar a un Cliente.
 
-*Pedido: una relación 1:1, esta relación indica que un Pedido solo puede tener una referencia de un Registra y un Registra solo una referencia de Pedido. Esta relación modifica a la Entidad Pedido y agrega la llave primaria de Registra como atributo.
+* _Pedido_: una relación 1:1, esta relación indica que un Pedido solo puede tener una referencia de un Registra y un Registra solo una referencia de Pedido. Esta relación modifica a la Entidad Pedido y agrega la llave primaria de Registra como atributo.
 
 En el siguiente apartado miraremos más a fondo la modificación de las Entidades cuando se hacen las relaciones y las tablas que estas relaciones generan. Recordemos que una entidad en una base de datos no es más que una tabla.
 
